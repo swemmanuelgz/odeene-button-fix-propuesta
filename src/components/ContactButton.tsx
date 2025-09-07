@@ -23,17 +23,24 @@ const ContactButton = () => {
         onClick={handleContactClick}
         aria-label="Iniciar contacto"
       >
-        {/* Texto del botón */}
+        {/* Texto del botón con efecto persiana */}
         <span className="contact-text">
-          inicio.contacte
+          {/* El contenido se maneja con CSS ::before y ::after */}
         </span>
         
-        {/* Icono de email */}
-        <img 
-          src="/images/icono_mail.png" 
-          alt="Email icon" 
-          className="contact-icon"
-        />
+        {/* Contenedor de iconos con efecto persiana */}
+        <div className="contact-icon-container">
+          <img 
+            src="/images/icono_mail.png" 
+            alt="Email icon" 
+            className="contact-icon-white"
+          />
+          <img 
+            src="/images/icono_mail_oscuro.png" 
+            alt="Email icon dark" 
+            className="contact-icon-dark"
+          />
+        </div>
       </button>
       
       {/* Texto descriptivo debajo del botón */}
